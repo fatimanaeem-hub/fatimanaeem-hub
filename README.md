@@ -17,7 +17,7 @@ Cybersecurity student at FAST NUCES, Islamabad. I work on security tooling, digi
 | [Blind Signature E-Voting](https://github.com/fatimanaeem-hub/blind-signature-evoting) | Voting demo using Chaum's blind signatures |
 | [Malware Classification](https://github.com/fatimanaeem-hub/Malware-classification-based-on-double-byte-feature-encoding) | Malware families sorted with double byte feature encoding |
 
-Most of these were team projects. Each README credits the team.
+Most of these were team projects.
 
 ## Skills
 
